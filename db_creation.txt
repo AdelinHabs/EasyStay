@@ -1,0 +1,43 @@
+create table users(
+	UserID varchar(6) primary key not null unique, 
+	Fullname text not null, 
+	Email text not null, 
+	Password text not null, 
+	Gender enum('M', 'F') not null, 
+	PicturePath text, 
+	Role enum('Client', 'Owner') not null
+);
+create table Hostel(
+	HostelID varchar(5) primary key not null unique, 
+	HostelName text not null, 
+	HostelLocation text not null
+); 
+create table Review(
+	ReviewID varchar(6) primary key not null unique, 
+	ReviewTitle text, 
+	ReviewContent text not null, 
+	StarRating decimal(2, 1) not null, 
+	Date date default current_date, 
+	UserID varchar(6) not null, 
+	HostelID varchar(5) not null, 
+	foreign key (UserID) references users(UserID), 
+	foreign key (HostelID) references Hostel(HostelID)
+);
+create table Rooms(
+	RoomID varchar(6) primary key not null unique, 
+	RoomNumber int, 
+	Status enum('Booked', 'Free') default 'free', 
+	HostelID varchar(5) not null, 
+	foreign key (HostelID) references Hostel(HostelID)
+);
+create table Offers(
+	OfferID varchar(6) primary key not null unique,
+	Bedroom int not null,
+	Wifi boolean not null,
+	Kitchen boolean not null,
+	Bathroom boolean not null,
+	Toilet boolean not null,
+	Gym boolean not null,
+	HostelID varchar(5) not null,
+	foreign key (HostelID) references Hostel(HostelID)
+);

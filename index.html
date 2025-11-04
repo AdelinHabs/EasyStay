@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!--FOR FONT-->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!--FOR ICONS-->
+    <script src="https://kit.fontawesome.com/8eed1c1f47.js" crossorigin="anonymous"></script>
+    
+    <!--FOR SLIDE SHOW-->
+    <link rel="stylesheet" href="magicslideshow/magicslideshow.css">
+</head>
+<body onload="windowLoad()">
+    <!--------------------------------------------------------HEADER--------------------------------------------------------------->
+    <header>
+        <!-----------LEFT HEADER------------------>
+        <div id="left-header">
+            <a href="./index.html" id="logo" style="text-decoration: none;">EasyStay</a>
+        </div>
+
+        
+
+        <!-----------RIGHT HEADER------------------>
+        <nav id="right-header"> 
+                <!-- <a href="">Rent out your hostel</a> -->
+                <!-- <a href="#review-section">Reviews</a> -->
+                <a href="#About-us-section">About Us</a>
+                <a href="#why-book-with-EasyStay-section">Why Book With EasyStay</a>
+                <!-- <a href="#contact-section">Contact Us</a> -->
+                <a href="login.html">LogIn</a>
+            <!-- <a href="mailto:adelinhaby@gmail.com">
+                Contact Us
+            </a> -->
+        </nav>
+        <nav id="right-header-minimised active">
+            
+        </nav>
+        
+    </header>
+
+    <!--------------------------------------------------------MAIN BODY--------------------------------------------------------------->
+    <main class="main-body">
+
+        <!-------------------------------FOLD-------------------------------------->
+        <section id="fold">
+
+            <!-----------SLIDE SHOW------------------>
+            <div class="slide-show">
+
+                <!--
+                <div class="slide-show-words">
+                    <p>Convenient Booking <br> At just a click of a <br> Button</p>
+                </div>
+            -->
+                <div class="slide-show-container">
+                    
+
+                    <div class="slide left-slide">
+                        <img src="./IMAGES/7.jpg" class="left-slide-img"/>
+                    </div>
+                    <div class="slide active-slide">
+                        <img src="./IMAGES/1.webp" class="active-slide-img"/>
+                    </div>
+                    <div class="slide right-slide">
+                        <img src="./IMAGES/2.jpg" class="right-slide-img"/>
+                    </div>
+                    <div class="slide">
+                        <img src="./IMAGES/3.jpeg"/>
+                    </div>
+                    <div class="slide">
+                        <img src="./IMAGES/4.jpg"/>
+                    </div>
+                    <div class="slide">
+                        <img src="./IMAGES/5.jpg"/>
+                    </div>
+                    
+                </div>
+
+            </div>
+
+            
+            <!-----------FEATURED ROOMS------------------>
+            <!-- <div class="featured">
+                <p>Comfort meets Convenience</p>
+            </div> -->
+
+        </section>
+
+        <!-------------------------------LOCATION SECTION-------------------------------------->
+        <section id="location-section">
+            <div class="location-section-header">
+                <!-- <p>Select a Location and view all available houses</p> -->
+                <p>Convenient Booking, At just a click of a Button</p>
+            </div>
+            <div class="rows">
+                
+                <div class="row-1">
+                    <h3 class="row-title">Popular houses at Mile 4</h3>
+                    <div class="location-images-container">
+                        <a href="./Location/MamaBelinda.html" target="_blank">
+                            <div class="location-images" id="img-Mama-Belinda">
+                                <img src="./IMAGES/1.webp" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Mama Belinda</strong>
+                                </p>    
+                            </div>
+                        </a>
+
+                        <a href="./Location/PathHostel.html" target="_blank">
+                            <div class="location-images" id="img-Path-Hostel">
+                                <img src="./IMAGES/2.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Path Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/TripleA.html" target="_blank">
+                            <div class="location-images" id="img-Triple A">
+                                <img src="./IMAGES/3.jpeg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Triple A</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/EwaMusawo.html" target="_blank">
+                            <div class="location-images" id="img-Ewa-Musawo">
+                                <img src="./IMAGES/4.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Ewa-Musawo</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/Jaja.html" target="_blank">
+                            <div class="location-images" id="img-Jaja">
+                                <img src="./IMAGES/5.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Jaja</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/IshanyuHostel.html" target="_blank">
+                            <div class="location-images" id="img-Ishanyu-Hostel">
+                                <img src="./IMAGES/6.png" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Ishanyu Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                    </div>
+                        
+                </div>
+
+
+                <div class="row-2">
+                    <h3 class="row-title">Available at Mile 3</h3>
+                    <div class="location-images-container">
+
+                        <a href="./Location/EwaHajjat.html" target="_blank">
+                            <div class="location-images" id="img-Ewa-Hajjat">
+                                <img src="./IMAGES/7.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Ewa Hajjat</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/AijukaHostel.html" target="_blank">
+                            <div class="location-images" id="img-Aijuka-Hostel">
+                                <img src="./IMAGES/8.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Aijuka Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/RwiziHostel.html" target="_blank">
+                            <div class="location-images" id="img-Rwizi-Hostel">
+                                <img src="./IMAGES/9.webp" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Rwizi Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/BuffaloHostel.html" target="_blank">
+                            <div class="location-images" id="img-Buffalo-Hostel">
+                                <img src="./IMAGES/10.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Buffalo Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/EdwardHostel.html" target="_blank">
+                            <div class="location-images" id="img-Edward-Hostel">
+                                <img src="./IMAGES/11.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Edward Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="./Location/PhillipHostel.html" target="_blank">
+                            <div class="location-images" id="img-Phillip">
+                                <img src="./IMAGES/12.jpg" class="featured-images">
+                                <p class="inner-words">
+                                    <strong>Phillip Hostel</strong>
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+
+                
+
+            </div>
+        </section>
+
+        <!-------------------------------ABOUT US-------------------------------------->
+        <section id="About-us-section">
+            <div class="About-us">
+                <h3 class="About-us-header">
+                    About Us
+                </h3>
+                <p class="About-us-paragraph">
+                    EasyStay was created to simplify the search for comfortable and affordable accommodation around Mbarara University of Science and Technology. We understand how challenging it can be to find reliable housing, especially for students, which is why we built this platform that connects users directly to verified hostels. Our mission is to make booking accommodation effortless through transparency, innovation, and customer satisfaction. With EasyStay, you can explore, compare, and secure your ideal stay — all from the comfort of your device.
+                </p>
+            </div>
+        </section>
+
+        <!-------------------------------Why Book With EasyStay SECTION-------------------------------------->
+        <section id="why-book-with-EasyStay-section">
+            <div class="why-book-with-EasyStay">
+                <h3 class="why-book-with-EasyStay-header">Why Book With EasyStay...?</h3>
+                <p class="why-book-with-EasyStay-paragraph">
+                    Many times fresh and continuing students at Mbarara University of Science and Technology face a challenge of getting accomodation, EasyStay is here to solve this challenge.<br><br>
+                    At EasyStay, we make finding the perfect accommodation simple, secure, and stress-free. Our platform connects you with verified rooms and hostels across Mbarara, ensuring comfort, affordability, and convenience. Whether you're a fresh student or a continuing student, we offer a wide range of options to suit your needs and budget. We offer responsive customer support and most importantly, EasyStay guarantees peace of mind every step of the way.
+                </p>
+            </div>
+        </section>
+
+
+
+        <!---------------------REVIEW----------------->
+
+        <section id="review-section">
+            <div id="review">
+                <div class="review-slide active">
+                    <p>"I found a very nice room in Katete without even being in Mbarara"</p>
+                    <h4>- Sarah K.</h4>
+                </div>
+                <div class="review-slide">
+                    <p>"Very user-friendly and efficient."</p>
+                    <h4>- Daniel M.</h4>
+                </div>
+                <div class="review-slide">
+                    <p>"Highly recommend for any institution."</p>
+                    <h4>- Grace A.</h4>
+                </div>
+
+                <div class="controls">
+                    <span class="prev">&#10094;</span>
+                    <span class="next">&#10095;</span>
+                </div>
+
+            </div>
+        </section>
+        
+
+    </main>
+
+    <!--------------------------------------------------------FOOTER--------------------------------------------------------------->
+    <footer id="contact-section">
+        <!---------------------------------CONTACT INFO---------------------------------------->
+        <div class="contact-info">
+            <div class="contact-info-left">
+                <a href="mailto:adelinhaby@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    adelinhaby@gmail.com
+                </a>
+            </div>
+            <div class="contact-info-right">
+                <h3>EasyStay</h3>
+                <p>
+                    All accomodation is available around
+                </p>
+                <p>
+                    Mbarara University of Science and Technology
+                </p>
+            </div>
+        </div>
+        
+        <!---------------------------------SEPARATOR---------------------------------------->
+        <div class="separator"></div>
+        
+        <!---------------------------------SOCIAL INFO---------------------------------------->
+        <div class="social-info">
+            <div class="social-info-left">
+                &copy; 2025 EasyStay All Rights Reserved
+            </div>
+            <div class="social-info-right">
+                <img src="./IMAGES/instagram-brands-solid-full.svg" class="social-icons">
+                <img src="./IMAGES/x-twitter-brands-solid-full.svg" class="social-icons">
+                <img src="./IMAGES/facebook-brands-solid-full.svg" class="social-icons">
+                <!-- <i class="fa-brands fa-instagram" id="social-icons"></i>
+                <i class="fa-brands fa-x-twitter" id="social-icons"></i>
+                <i class="fa-brands fa-facebook"  id="social-icons"></i> -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("slides");
+            for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}    
+            slides[slideIndex-1].style.display = "block";  
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+    </script> -->
+
+    <script src="./script.js"></script>
+</body>
+</html>

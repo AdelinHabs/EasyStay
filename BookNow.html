@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./BookNow.css">
+    <!--FOR FONT-->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!--FOR ICONS-->
+    <script src="https://kit.fontawesome.com/8eed1c1f47.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!--------------------------------------------------------HEADER--------------------------------------------------------------->
+    <header>
+        <!-----------LEFT HEADER------------------>
+        <div id="left-header">
+            <a href="./index.html" id="logo" style="text-decoration: none;">EasyStay</a>
+        </div>
+
+        
+
+        <!-----------RIGHT HEADER------------------>
+        <nav id="right-header"> 
+                <a href="">Rent out your hostel</a>
+                <!-- <a href="#review-section">Reviews</a> -->
+                <!-- <a href="#About-us-section">About Us</a> -->
+                <!-- <a href="#why-book-with-EasyStay-section">Why Book With EasyStay</a> -->
+                <!-- <a href="#contact-section">Contact Us</a> -->
+                <a href="login.html">LogIn</a>
+            <!-- <a href="mailto:adelinhaby@gmail.com">
+                Contact Us
+            </a> -->
+        </nav>
+        <nav id="right-header-minimised active">
+            
+        </nav>
+        
+    </header>
+
+    <main>
+        <section class="form-section">
+            <form>
+                <div class="form-title">BOOK NOW</div>
+
+                <div class="input-wrapper">
+                    <i id="icon" class="fa-solid fa-user"></i>
+                    <div class="separator"></div>
+                    <input type="text" name="name" placeholder="name" class="name-entry" required>
+                </div>
+
+                <div class="input-wrapper">
+                    <i id="icon" class="fa-solid fa-envelope"></i>
+                    <div class="separator"></div>
+                    <input type="email" name="email" placeholder="Email" class="email-entry" required>
+                </div>
+
+                <div class="input-wrapper">
+                    <i id="icon" class="fa-solid fa-message"></i>
+                    <div class="separator"></div>
+                    <input type="text" name="message" placeholder="message" class="message-entry">
+                </div>
+
+                <button type="submit" class="book-button" onclick="book('MamaBelinda')">BOOK NOW</button>
+            </form>
+        </section>
+
+        
+
+    </main>
+
+    <!--------------------------------------------------------FOOTER--------------------------------------------------------------->
+    <footer id="contact-section">
+        <!---------------------------------CONTACT INFO---------------------------------------->
+        <div class="contact-info">
+            <div class="contact-info-left">
+                <a href="mailto:adelinhaby@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    adelinhaby@gmail.com
+                </a>
+            </div>
+            <div class="contact-info-right">
+                <h3>EasyStay</h3>
+                <p>
+                    All accomodation is available around
+                </p>
+                <p>
+                    Mbarara University of Science and Technology
+                </p>
+            </div>
+        </div>
+        
+        <!---------------------------------SEPARATOR---------------------------------------->
+        <div class="separator"></div>
+        
+        <!---------------------------------SOCIAL INFO---------------------------------------->
+        <div class="social-info">
+            <div class="social-info-left">
+                &copy; 2025 EasyStay All Rights Reserved
+            </div>
+            <div class="social-info-right">
+                <img src="./IMAGES/instagram-brands-solid-full.svg" class="social-icons">
+                <img src="./IMAGES/x-twitter-brands-solid-full.svg" class="social-icons">
+                <img src="./IMAGES/facebook-brands-solid-full.svg" class="social-icons">
+                <!-- <i class="fa-brands fa-instagram" id="social-icons"></i>
+                <i class="fa-brands fa-x-twitter" id="social-icons"></i>
+                <i class="fa-brands fa-facebook"  id="social-icons"></i> -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- <script src="./script.js"></script> -->
+
+    
+    <!-- <script>
+        function book(hostelId) {
+            // Save booking in session storage
+            sessionStorage.setItem(hostelId, "booked");
+
+            // Go back to the previous page
+            if (document.referrer !== "") {
+                window.history.go(-1);
+            }
+        }
+    </script> -->
+
+    <script>
+        function book(hostelId) {
+        window.location.href = `./Location/MamaBelinda.html?booked=${hostelId}`;
+        }
+    </script>
+
+
+</body>
+</html>

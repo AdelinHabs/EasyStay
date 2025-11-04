@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Belinda</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../location.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!--FOR FONT-->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!--FOR ICONS-->
+    <script src="https://kit.fontawesome.com/8eed1c1f47.js" crossorigin="anonymous"></script>
+    <script src="../script.js"></script>
+    <!--FOR SLIDE SHOW-->
+    <link rel="stylesheet" href="magicslideshow/magicslideshow.css">
+<script src="magicslideshow/magicslideshow.js"></script>
+</head>
+<body onload="windowLoad()">
+    <!--------------------------------------------------------HEADER--------------------------------------------------------------->
+    <header>
+        <!-----------LEFT HEADER------------------>
+        <div id="left-header">
+            <a href="../index.html" id="logo" style="text-decoration: none;">EasyStay</a>
+        </div>
+
+        <!-----------MIDDLE HEADER------------------
+        <div id="middle-header">
+            <div class="search-container" onload="searchClick()">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i> 
+                <input type="text" class="search-input" placeholder="Search by Filter">
+            </div>
+        </div>
+    -->
+
+        <!-----------RIGHT HEADER------------------>
+        <nav id="right-header"> 
+                <!-- <a href="">Rent out your hostel</a> -->
+                <a href="#review-section">Reviews</a>
+                <a href="#About-us-section">About Us</a>
+                <a href="#why-book-with-EasyStay-section">Why Book With EasyStay</a>
+                <a href="#contact-section">Contact Us</a>
+                <a href="../login.html">LogIn</a>
+            <!-- <a href="mailto:adelinhaby@gmail.com">
+                Contact Us
+            </a> -->
+        </nav>
+        
+    </header>
+
+    <!--------------------------------------------------------MAIN BODY--------------------------------------------------------------->
+    <main class="main-body">
+
+        
+        <section class="hostel-display">
+            <div class="hostel-display-title-container">
+                <h3 class="hostel-display-title">Aijuka Hostel</h3>
+            </div>
+            <div class="hostel-display-images">
+                <img src="../IMAGES/8.jpg" class="hostel-display-image" style="border-bottom-left-radius: 20px; border-top-left-radius: 20px;">
+                <div class="hostel-display-smaller-images">
+                    <img src="../IMAGES/12.jpg" class="hostel-display-smaller-image">
+                    <img src="../IMAGES/xxxxx.jpg"class="hostel-display-smaller-image">
+                </div>
+                <div class="hostel-display-smaller-images">
+                    <img src="../IMAGES/yyyyy.webp" class="hostel-display-smaller-image" style="border-top-right-radius: 20px;">
+                    <img src="../IMAGES/yyyyyy.jpg"class="hostel-display-smaller-image" style="border-bottom-right-radius: 20px;">
+                </div>
+            </div>
+        </section>
+
+        <section class="hostel-description-and-book-now">
+            <section class="hostel-description">
+                <div class="hostel-description-container">
+                    <h3 class="hostel-description-title">Aijuka Hostel</h3>
+                    <p class="hostel-description-content">
+                        Located 200 metres off Bushenyi Road along the road opposite DreamWood Suites
+                    </p>
+                </div>
+                
+                <div class="hostel-description-offers-conatiner">
+                    <h3 class="hostel-description-offers-title">What this place offers</h3>
+
+                    <div class="hostel-description-offers-content">
+                        <ul class="hostel-description-offers-content-list">
+                            <li class="offer"><i class="fa-solid fa-wifi"></i> &nbsp; Wifi</li>
+                            <li class="offer"><i class="fa-solid fa-bed"></i>1 Bedroom</li>
+                            <li class="offer unavailable"><i class="fa-solid fa-kitchen-set"></i>Kitchen</li>
+                            <li class="offer"><i class="fa-solid fa-bath"></i>Bathroom</li>
+                            <li class="offer"><i class="fa-solid fa-restroom"></i>Toilet</li>
+                            <li class="offer unavailable"><i class="fa-solid fa-dumbbell"></i>GYM</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>    
+
+            <section class="book-now">
+                <div class="book-now-container">
+                    <h3 class="book-now-title">Details</h3>
+
+                    <div class="book-now-content">
+                        UGX 150,000 / month<br>
+                        Discount of 50% during holidays<br>
+                        Water and Electricity prices exclusive<br>
+                        Accomodates up to two people
+                    </div>
+                    <button type="submit" class="book-now-button">Book Now</button>
+                </div>
+                
+            </section>
+        </section>
+
+        <section class="host">
+            <h3 style="font-size: 35px; margin: 10px 0 20px 0;">Meet Your Host</h3>
+            <div class="host-details">
+                <div class="host-pic">
+                    <img src="../IMAGES/Reviewers/3.jpg" alt="" class="host-logo">
+                    <p style="font-weight: bold; font-size: 20px; margin: 20px;">Bruno</p>
+                </div>
+                <div class="host-details-content">
+                    ADELIN Bruno
+                    <a href="mailto:adelinhaby@gmail.com" class="host-email">
+                        <i class="fa-regular fa-envelope"></i>
+                        adelinhaby@gmail.com
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- <div class="separator"></div> -->
+
+        <section id="review-section">
+            <h2 class="review-section-title">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half"></i>4.95
+            </h2>
+            <h3 style="font-weight: 400px; margin: 20px 0 0 0;">Guest Favourite</h3><br>
+            <p class="review-section-content" style="margin: 0 0 25px 0;">
+                This hostel is a favourite for campus students who study from Kihumuro Main Campus of Mbarara University of Science and Technology
+            </p>
+
+            <div class="review-tabs">
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/3.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">HABIMANA ADELIN
+                            <p class="stars">
+                                ★★★★★
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">2nd September 2025</span>
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Excellent Experience</h3>
+                    <p>
+                        I had an amazing stay! The rooms were clean, the beds were comfortable, and the staff was super friendly and helpful. The WiFi was fast and reliable, and I loved the common area where I met other travelers. I’d definitely stay here again.
+                    </p>
+                </div>
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/IMG_20240711_074110_297.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">APENYO ISAAC
+                            <p class="stars">
+                                ★★★★★
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">15th August 2025</span>
+                                
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Great Value for Money</h3>
+                    <p>
+                        For the price, this hostel exceeded my expectations. The location is perfect close to shops, restaurants, and public transport. The kitchen was well-equipped and the environment felt safe and welcoming.
+                    </p>
+                </div>
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/IMG_20240711_074132_423.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">ASIANZU DERRICK
+                            <p class="stars">
+                                ★★★★★
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">10th August 2025</span>
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Perfect for Students</h3>
+                    <p>
+                        The hostel is very organized, quiet enough to study, and has good laundry facilities. The free parking and WiFi made life easier. I also liked that there’s a backyard where we could relax after classes.
+                    </p>
+                </div>
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/IMG_20240711_074058_063.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">ARYATUSINGUZA DERRICK
+                            <p class="stars">
+                                ★★★★⯨
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">3rd August 2025</span>
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Friendly Atmosphere</h3>
+                    <p>
+                        The staff made me feel at home from day one. Everyone here is kind and respectful. The rooms were cleaned regularly, and there were security cameras, which made me feel safe.
+                    </p>
+                </div>
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/IMG_20240711_074025_729.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">NANYANZI HADIJAH
+                            <p class="stars">
+                                ★★★★⯨
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">1st August 2025</span>
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Decent Stay but Could Improve</h3>
+                    <p>
+                        Overall, the hostel was fine. The rooms were okay, and the WiFi worked well, but the bathrooms could use a bit more cleaning. Also, it gets noisy at night sometimes.
+                    </p>
+                </div>
+                <div class="review-tab">
+                    <div class="reviewer">
+                        <img src="../IMAGES/Reviewers/2.jpg" alt="" class="logo">
+                        <h6 class="reviewer-name">HABIMANA ADELIN
+                            <p class="stars">
+                                ★★★★⯨
+                                <span class="dot">&middot;</span>
+                                <span style="font-weight: 300;">1st August 2025</span>
+                            </p>
+                        </h6>
+                    </div>
+
+                    <h3>Good but Noisy</h3>
+                    <p>
+                        I liked the location and the staff were friendly, but the walls are a bit thin you can hear people talking in the next room. Maybe consider adding some soundproofing.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-------------------------------ABOUT US-------------------------------------->
+        <section id="About-us-section">
+            <div class="About-us">
+                <h3 class="About-us-header">
+                    About Us
+                </h3>
+                <p class="About-us-paragraph">
+                    EasyStay was created to simplify the search for comfortable and affordable accommodation around Mbarara University of Science and Technology. We understand how challenging it can be to find reliable housing, especially for students, which is why we built this platform that connects users directly to verified hostels. Our mission is to make booking accommodation effortless through transparency, innovation, and customer satisfaction. With EasyStay, you can explore, compare, and secure your ideal stay — all from the comfort of your device.
+                </p>
+            </div>
+        </section>
+
+
+
+        <!-------------------------------Why Book With EasyStay SECTION-------------------------------------->
+        <section id="why-book-with-EasyStay-section">
+            <div class="why-book-with-EasyStay">
+                <h3 class="why-book-with-EasyStay-header">Why Book With EasyStay...?</h3>
+                <p class="why-book-with-EasyStay-paragraph">
+                    Many times fresh and continuing students at Mbarara University of Science and Technology face a challenge of getting accomodation, EasyStay is here to solve this challenge.<br><br>
+                    At EasyStay, we make finding the perfect accommodation simple, secure, and stress-free. Our platform connects you with verified rooms and hostels across Mbarara, ensuring comfort, affordability, and convenience. Whether you're a fresh student or a continuing student, we offer a wide range of options to suit your needs and budget. We offer responsive customer support and most importantly, EasyStay guarantees peace of mind every step of the way.
+                </p>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!--------------------------------------------------------FOOTER--------------------------------------------------------------->
+    <footer id="contact-section">
+        <!---------------------------------CONTACT INFO---------------------------------------->
+        <div class="contact-info">
+            <div class="contact-info-left">
+                <a href="mailto:adelinhaby@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    adelinhaby@gmail.com
+                </a>
+            </div>
+            <div class="contact-info-right">
+                <h3>EasyStay</h3>
+                <p>
+                    All accomodation is available around
+                </p>
+                <p>
+                    Mbarara University of Science and Technology
+                </p>
+            </div>
+        </div>
+        
+        <!---------------------------------SEPARATOR---------------------------------------->
+        <div class="separator"></div>
+        
+        <!---------------------------------SOCIAL INFO---------------------------------------->
+        <div class="social-info">
+            <div class="social-info-left">
+                &copy; 2025 EasyStay All Rights Reserved
+            </div>
+            <div class="social-info-right">
+                <img src="../IMAGES/instagram-brands-solid-full.svg" class="social-icons">
+                <img src="../IMAGES/x-twitter-brands-solid-full.svg" class="social-icons">
+                <img src="../IMAGES/facebook-brands-solid-full.svg" class="social-icons">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

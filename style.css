@@ -1,0 +1,424 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Nunito", sans-serif;
+    /* font-family: 'Arial', 'Helvetica Neue', sans-serif; */
+    /* font-family: 'Circular'; */
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: #FFFFFF;
+    width: 100vw;
+}
+
+/*----------------------------------------HEADER-------------------------------------*/
+header{
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    padding: 0 40px;
+    transition: all 0.4s ease;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    align-items: center;
+    background-color: #FFFFFF;
+    background-color: #ebebeb;
+    border-bottom: 1px solid rgb(181, 179, 179);
+    box-shadow: 0px 10px 60px 2px rgba(11,28,72,0.4);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+/*-------------LEFT HEADER-----------*/
+#left-header{
+    position: absolute;
+    width: 136px;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    color: #0B1C48;
+    cursor: default;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+#logo {
+    color: #0B1C48;
+    font-size: 32px;
+    margin-bottom: 10px;
+    transition: all 0.4s ease;
+}
+/*--------------MIDDLE CONTAINER---------------*/
+#middle-header{
+    margin: 0 0 0 140px;
+
+}
+.search-container{
+    width: 45px;
+    height: 40px;
+    border: 1px solid #0B1C48;
+    border-radius: 30%;
+    cursor: pointer;
+}
+.search-container.open{
+    align-self: flex-end;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    /* color:white ; */
+    background-color: #FFFFFF;
+    width: 250px;
+    height: 35px;
+    align-content: center;
+    border-radius: 30px;
+    border: 1px solid #0B1C48;
+}
+.search-container.open:focus-within { /* Smooth single highlight on focus */
+    border-color: #1a2d6d; /* darker border */
+    box-shadow: 0 0 8px rgba(11, 28, 72, 0.25); /* soft glow */
+}
+.search-icon{
+    padding: 8px 0 0 10px;
+    color: #0B1C48;
+    font-size: 20px;
+}
+.search-icon.open{
+    padding: 8px 0 0 15px;
+}
+.search-input{
+    display: none;
+}
+.search-input.open{
+    background: transparent;
+    color: #0B1C48;
+    width: 200px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 21px;
+    padding: 0 0 0 15px;
+}
+.search-input:focus{
+    outline: none;
+}
+.search-input::placeholder{
+    color: gray;
+    opacity: 1;
+    font-size: 21px;
+}
+
+/*-------------RIGHT HEADER-----------*/
+#right-header{
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+#right-header a {
+    text-decoration: none;
+    color: #1a2d6d;
+}
+#right-header a:hover {
+    text-decoration: underline;
+}
+
+
+/*------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+/*--------------HEADER AFTER SCROLL-----------*/
+header.scrolled {
+    position: fixed;         /* make it sticky when scrolling up */
+    top: 0;
+    height: 70px;
+    /* justify-content: flex-start; push content left */
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px); /* add glassy blur */
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+header.scrolled .left-header {
+    flex-direction: row; /* logo beside search */
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    /* transform: translateX(50px); slide to left */
+}
+header.scrolled #logo {
+    transform: translate(-565px, 15px);
+    font-size: 24px;
+    margin-bottom: 0;
+}
+header.scrolled #search-container {
+    transform: translateY(-15px);
+    width: 450px;
+    height: 40px;
+}
+header.scrolled #search-input{
+    width: 420px;
+}
+header.scrolled #search-icon{
+    padding: 11px 0 0 15px;
+    font-size: 17px;
+}
+
+/*----------------------------------------MAIN BODY-------------------------------------*/
+.main-body{
+    margin: 90px 0 0 0;
+    z-index: 5;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center; */
+}
+
+
+/*-------------------WHY BOOK WITH EASY STAY-------------------------*/
+#why-book-with-EasyStay-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-margin-top: 90px;
+}
+.why-book-with-EasyStay{
+    width: 80%;
+    text-align: left;
+    padding: 30px 0;
+}
+
+/*-------------------ABOUT US-------------------------*/
+#About-us-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-margin-top: 90px;
+}
+.About-us{
+    background: #0B1C48;
+    color: #fff;
+    width: 500px;
+    height: 430px;
+    border-radius: 50%;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+.About-us:hover {
+    transform: scale(1.03);
+}
+
+.About-us-header {
+    margin-bottom: 15px;
+    color: #4cc9f0;
+}
+
+.About-us-paragraph {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/*---------------------review----------------------------*/
+#review-section{
+    scroll-margin-top: 90px;
+}
+#review {
+    position: relative;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.review-slide {
+    display: none;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.review-slide.active {
+    display: block;
+}
+
+.review-slide p {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.review-slide h4 {
+    color: #555;
+}
+
+.controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translate(-4%, -50%);
+}
+
+.controls span {
+    cursor: pointer;
+    font-size: 2rem;
+    color: #999;
+    padding: 5px 15px;
+    transition: color 0.3s;
+}
+
+.controls span:hover {
+    color: #333;
+}
+
+
+
+/*-----------------contact-us-section--------------------*/
+#contact-section{
+    scroll-margin-top: 90px;
+}
+#Contact-us{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#contact-us-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 475px;
+}
+#contact-us-form-title{
+    font-size: 30px;
+}
+#contact-us-form input{
+    font-size: 15px;
+    width: 450px;
+    min-width: 300px;
+    min-height: 50px;
+    margin: 5%;
+    border-radius: 10px;
+    border: none;
+    background: rgb(242, 240, 240);
+    padding: 0 0 0 10px;
+    transition: all 0.3s ease;
+}
+#contact-us-form input:hover{
+    transform: scale(1.1);
+}
+#contact-us-form input:focus{
+    outline: none;
+    border: 1px solid #0B1C48;
+}
+
+
+/*----------------------------------------FOOTER-------------------------------------*/
+footer{
+    /* height: 200px; */
+    bottom: 0;
+    background-color: #3A97D4;
+}
+/*-------------CONTACT INFO-----------*/
+.contact-info{
+    width: 100%;
+    height: 180px;
+    display: flex;
+    flex-direction: row ;
+    justify-content: space-between;
+}
+.contact-info-left{
+    left: 0;
+    align-content: center;
+    justify-content: center;
+    margin: 0 0 0 20px;
+}
+.contact-info-left a{
+    color: #0B1C48;
+    text-decoration: none;
+}
+.contact-info-right{
+    right: 0;
+    align-content: center;
+    justify-content: center;
+    justify-items: end;
+    margin: 0 20px 0 0;
+}
+.contact-info-right h3{
+    font-size: 30px;
+}
+/*-------------SEPARATOR-----------*/
+.separator{
+    border: 1px solid rgb(183, 181, 181);
+}
+/*-------------SOCIAL INFO-----------*/
+.social-info{
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 30px;
+}
+.social-info-left{
+    left: 0;
+}
+.social-info-right{
+    right: 0;
+    margin: 0 40px 0 0;
+    display: flex;
+    gap: 25px;
+}
+.social-icons{
+    width: 30px;
+    height: 30px;
+    color: #0B1C48;
+}
+
+
+
+
+/*---------------------MEDIA QUERIES-------------------*/
+@media screen and (max-width: 767px) {
+    .About-us{
+        height: 450px;
+    }
+    .contact-info{
+        flex-direction: column;
+    }
+    .contact-info-left{
+        margin: 20px 0 0 0;
+        text-align: center;
+    }
+    .contact-info-right{
+        justify-items: center;
+        margin: 0 0 20px 0;
+    }
+    .separator{
+        margin: 5px 0;
+    }
+    .social-info{
+        flex-direction: column;
+        height: 90px;
+    }
+    .social-info-left{
+        margin: 5px 0 0 0;
+    }
+    .social-info-right{
+        margin: 0 0 10px 0;
+    }
+}

@@ -1,0 +1,45 @@
+INSERT INTO users (UserID, Fullname, Email, Password, Gender, PicturePath, Role) VALUES
+('OW0001', 'ADELIN Bruno', 'adelinhaby@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'M', '/IMAGES/Reviewers/2.jpg', 'Owner'),
+('CL0001', 'HABIMANA ADELIN', 'habimana@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'M', '/IMAGES/Reviewers/3.jpg', 'Client'),
+('CL0002', 'APENYO ISAAC', 'isaac@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'M', '/IMAGES/Reviewers/IMG_20240711_074110_297.jpg', 'Client'),
+('CL0003', 'ASIANZU DERRICK', 'derrick@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'M', '/IMAGES/Reviewers/IMG_20240711_074132_423.jpg', 'Client'),
+('CL0004', 'ARYATUSINGUZA DERRICK', 'aryatu@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'M', '/IMAGES/Reviewers/IMG_20240711_074058_063.jpg', 'Client'),
+('Cl0005', 'NANYANZI HADIJAH', 'hadijah@gmail.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'F', '/IMAGES/Reviewers/IMG_20240711_074025_729.jpg', 'Client');
+
+
+INSERT INTO Offers (OfferID, Bedroom, Wifi, Kitchen, Bathroom, Toilet, Gym, HostelID) VALUES
+('OF0001', 1, TRUE, TRUE, TRUE, TRUE, FALSE, 'H0001'),
+('OF0002', 2, TRUE, TRUE, TRUE, TRUE, TRUE, 'H0002'),
+('OF0003', 1, TRUE, FALSE, TRUE, TRUE, FALSE, 'H0003');
+
+INSERT INTO Rooms (RoomID, RoomNumber, Status, HostelID) VALUES
+('RM0001', 101, 'Free', 'H0001'),
+('RM0002', 102, 'Booked', 'H0001'),
+('RM0003', 103, 'Free', 'H0001'),
+('RM0004', 104, 'Free', 'H0001'),
+('RM0005', 105, 'Booked', 'H0001');
+
+INSERT INTO Review (ReviewID, ReviewTitle, ReviewContent, StarRating, Date, UserID, HostelID) VALUES
+('RV0001', 'Excellent Experience', 'I had an amazing stay! The rooms were clean, the beds were comfortable, and the staff was super friendly and helpful. The WiFi was fast and reliable, and I loved the common area where I met other travelers. I would definitely stay here again.', 5.0, '2025-09-02', 'CL0001', 'H0001'),
+('RV0002', 'Great Value for Money', 'For the price, this hostel exceeded my expectations. The location is perfect close to shops, restaurants, and public transport. The kitchen was well-equipped and the environment felt safe and welcoming.', 5.0, '2025-08-15', 'CL0002', 'H0001'),
+('RV0003', 'Perfect for Students', 'The hostel is very organized, quiet enough to study, and has good laundry facilities. The free parking and WiFi made life easier. I also liked that there is a backyard where we could relax after classes.', 5.0, '2025-08-10', 'CL0003', 'H0001'),
+('RV0004', 'Friendly Atmosphere', 'The staff made me feel at home from day one. Everyone here is kind and respectful. The rooms were cleaned regularly, and there were security cameras, which made me feel safe.', 4.5, '2025-08-03', 'CL0004', 'H0001'),
+('RV0005', 'Decent Stay but Could Improve', 'Overall, the hostel was fine. The rooms were okay, and the WiFi worked well, but the bathrooms could use a bit more cleaning. Also, it gets noisy at night sometimes.', 4.0, '2025-08-01', 'CL0005', 'H0001'),
+('RV0006', 'Good but Noisy', 'I liked the location and the staff were friendly, but the walls are a bit thin you can hear people talking in the next room. Maybe consider adding some soundproofing.', 4.0, '2025-08-01', 'CL0001', 'H0001');
+
+
+INSERT INTO hostel (
+    HostelID, HostelName, HostelLocation, MainImage, Image1, Image2, Image3, Image4, Image5, Image6
+) VALUES
+('H0016', 'Ajjuka Hostel', 'Located near Mbarara University', './IMAGES/1.webp', './IMAGES/2.jpg', './IMAGES/3.jpeg', './IMAGES/4.jpg', './IMAGES/5.jpg', './IMAGES/6.png', './IMAGES/7.jpg'),
+('H0005', 'Buffalo Hostel', 'Located near Mbarara University', './IMAGES/2.jpg', './IMAGES/3.jpeg', './IMAGES/4.jpg', './IMAGES/5.jpg', './IMAGES/6.png', './IMAGES/7.jpg', './IMAGES/8.jpg'),
+('H0006', 'Edward Hostel', 'Located near Mbarara University', './IMAGES/3.jpeg', './IMAGES/4.jpg', './IMAGES/5.jpg', './IMAGES/6.png', './IMAGES/7.jpg', './IMAGES/8.jpg', './IMAGES/9.webp'),
+('H0007', 'Ewa Hajat Hostel', 'Located near Mbarara University', './IMAGES/4.jpg', './IMAGES/5.jpg', './IMAGES/6.png', './IMAGES/7.jpg', './IMAGES/8.jpg', './IMAGES/9.webp', './IMAGES/10.jpg'),
+('H0008', 'Ewa Musawo Hostel', 'Located near Mbarara University', './IMAGES/5.jpg', './IMAGES/6.png', './IMAGES/7.jpg', './IMAGES/8.jpg', './IMAGES/9.webp', './IMAGES/10.jpg', './IMAGES/11.jpg'),
+('H0009', 'Ishanyu Hostel', 'Located near Mbarara University', './IMAGES/6.png', './IMAGES/7.jpg', './IMAGES/8.jpg', './IMAGES/9.webp', './IMAGES/10.jpg', './IMAGES/11.jpg', './IMAGES/12.jpg'),
+('H0010', 'Jaja Hostel', 'Located near Mbarara University', './IMAGES/7.jpg', './IMAGES/8.jpg', './IMAGES/9.webp', './IMAGES/10.jpg', './IMAGES/11.jpg', './IMAGES/12.jpg', './IMAGES/13.png'),
+('H0011', 'Mama Belinda Hostel', 'Located near Mbarara University', './IMAGES/8.jpg', './IMAGES/9.webp', './IMAGES/10.jpg', './IMAGES/11.jpg', './IMAGES/12.jpg', './IMAGES/13.png', './IMAGES/14.jpg'),
+('H0012', 'Path Hostel', 'Located near Mbarara University', './IMAGES/9.webp', './IMAGES/10.jpg', './IMAGES/11.jpg', './IMAGES/12.jpg', './IMAGES/13.png', './IMAGES/14.jpg', './IMAGES/15.jpg'),
+('H0013', 'Phillip Hostel', 'Located near Mbarara University', './IMAGES/10.jpg', './IMAGES/11.jpg', './IMAGES/12.jpg', './IMAGES/13.png', './IMAGES/14.jpg', './IMAGES/15.jpg', './IMAGES/1.webp'),
+('H0014', 'Rwizi Hostel', 'Located near Mbarara University', './IMAGES/11.jpg', './IMAGES/12.jpg', './IMAGES/13.png', './IMAGES/14.jpg', './IMAGES/15.jpg', './IMAGES/1.webp', './IMAGES/2.jpg'),
+('H0015', 'Triple A Hostel', 'Located near Mbarara University', './IMAGES/12.jpg', './IMAGES/13.png', './IMAGES/14.jpg', './IMAGES/15.jpg', './IMAGES/1.webp', './IMAGES/2.jpg', './IMAGES/3.jpeg');

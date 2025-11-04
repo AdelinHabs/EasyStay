@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyStay Login</title>
+    <link rel="stylesheet" href="./login.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/8eed1c1f47.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header>
+        <!-----------LEFT HEADER------------------>
+        <div id="left-header">
+            <a href="./index.html" id="logo" style="text-decoration: none;">EasyStay</a>
+        </div>
+
+        <!-----------RIGHT HEADER------------------>
+        <nav id="right-header">
+            Have an account already? <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+
+
+
+
+    <div id="login-signup">
+            <div class="signup-container">            
+                    <form action="SignUp.php " method="post">
+                        <div class="form-title">Register</div>
+
+                        <div class="fullname-input-wrapper">
+                            <i id="user-icon" class="fa-solid fa-user"></i>
+                            <div class="separator"></div>
+                            <input type="text" name="Fullname" placeholder="Full name" class="name-entry" required>
+                        </div>
+
+                        <div class="email-input-wrapper">
+                            <i id="email-icon" class="fa-solid fa-envelope"></i>
+                            <div class="separator"></div>
+                            <input type="email" name="email" placeholder="Email" class="email-entry" required>
+                        </div>
+
+                        <div class="gender-input-wrapper">
+                            <div class="title-for-radio-input">
+                                <span class="horizontal-separator"></span>
+                                <h4 class="title">Gender</h4>
+                                <span class="horizontal-separator"></span>
+                            </div>
+
+                            <div class="gender-male">
+                                <i id="gender-icon" class="fa-solid fa-person"></i>
+                                <div class="separator"></div>
+                                <input type="radio" name="gender" class="gender-entry" value="M" required> Male
+                            </div>
+
+                            <div class="gender-female">
+                                <i id="gender-icon" class="fa-solid fa-person-dress"></i>
+                                <div class="separator"></div>
+                                <input type="radio" name="gender" class="gender-entry" value="F" required> Female
+                            </div>
+
+                        </div>
+
+                        <div class="role-input-wrapper">
+                            <div class="title-for-radio-input">
+                                <span class="horizontal-separator"></span>
+                                <h4 class="title">Role</h4>
+                                <span class="horizontal-separator"></span>
+                            </div>
+                            <div class="role-client">
+                                <i id="role-icon" class="fa-solid fa-user"></i>
+                                <div class="separator"></div>
+                                <input type="radio" name="role" class="role-entry" value="Client" required> Client
+                            </div>
+
+                            <div class="role-owner">
+                                <i id="role-icon" class="fa-solid fa-house-user"></i>
+                                <div class="separator"></div>
+                                <input type="radio" name="role" class="role-entry" value="Owner" required> Owner
+                            </div>
+
+                        </div>
+
+
+                        <div class="password-input-wrapper">
+                            <i id="lock-icon" class="fa-solid fa-lock"></i>
+                            <div class="separator"></div>
+                            <input type="password" name="Password" placeholder="Password" class="password-entry">
+                        </div>
+                        
+                        <button type="submit"  class="login-register">REGISTER</button>
+                        
+                        
+
+
+                        
+                    </form>
+                </div>
+    </div>
+</body>
+</html>
